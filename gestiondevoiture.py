@@ -57,6 +57,10 @@ v2 = Voiture("202616", 2026, "Honda", 3000)
 
 e1.afficherInformations()
 e2.afficherInformations()
-
 v1.afficherInformations()
 v2.afficherInformations()
+
+e1.affecterVoiture(v1)
+e2.affecterVoiture(v2)
+e1.afficherInformations()
+e2.afficherInformations()
