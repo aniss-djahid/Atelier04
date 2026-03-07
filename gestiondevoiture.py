@@ -48,3 +48,9 @@ class Voiture:
             print("Aucun chauffeur")
         else:
             print("Chauffeur :", self.chauffeur.nom, self.chauffeur.prenom)
+
+e1 = Employe("XXX11", "Aniss", "Djahid")
+e2 = Employe("YYY22", "Leona", "Michelle")
+
+v1 = Voiture("202516", 2025, "Mercedes", 2000)
+v2 = Voiture("202616", 2026, "Honda", 3000)
