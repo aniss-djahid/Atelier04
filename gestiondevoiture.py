@@ -54,3 +54,9 @@ e2 = Employe("YYY22", "Leona", "Michelle")
 
 v1 = Voiture("202516", 2025, "Mercedes", 2000)
 v2 = Voiture("202616", 2026, "Honda", 3000)
+
+e1.afficherInformations()
+e2.afficherInformations()
+
+v1.afficherInformations()
+v2.afficherInformations()
