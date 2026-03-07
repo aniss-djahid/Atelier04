@@ -38,4 +38,13 @@ class Voiture:
         self.kilometrage = kilometrage
         self.chauffeur = None
 
+    def afficherInformations(self):
+        print("Voiture :", self.marque)
+        print("Matricule :", self.matricule)
+        print("Annee :", self.annee)
+        print("Kilometrage :", self.kilometrage)
 
+        if self.chauffeur == None:
+            print("Aucun chauffeur")
+        else:
+            print("Chauffeur :", self.chauffeur.nom, self.chauffeur.prenom)
